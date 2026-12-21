@@ -1,8 +1,7 @@
 baseURL = "https://wccomps.org/"
 locale = "en-us"
 title = "WCCOMPS - Western Coalition of Competitions"
-
-ignoreLogs = ['warning-goldmark-raw-html']
+disableKinds = ["taxonomy", "term"]
 
 [params]
   description = "WCCOMPS brings together three collegiate cybersecurity competitions: WRCCDC, PRCCDC and CIRCUS."
@@ -10,12 +9,6 @@ ignoreLogs = ['warning-goldmark-raw-html']
   email = "info@wccomps.org"
   github = "https://github.com/wccomps"
   archive = "https://archive.wccomps.org"
-  
-  # Homepage settings
-  enable_carousel = true  # Set to false to use simple hero instead
-
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
-
-

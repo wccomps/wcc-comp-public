@@ -1,0 +1,12 @@
+<div class="col-md-6 col-lg-4">
+    <article class="tile">
+        <h3>{{ .name }}</h3>
+        <p class="tile-kicker">{{ .full_name }}</p>
+        <p>{{ .description }}</p>
+        {{- with .url }}
+        <a class="tile-link" href="{{ . }}">{{ strings.TrimSuffix "/" (strings.TrimPrefix "https://" .) }} <span aria-hidden="true">&#8599;&#xFE0E;</span></a>
+        {{- else }}
+        <a class="tile-link" href="/competitions/{{ .id }}/">Seasons and results <span aria-hidden="true">&rarr;</span></a>
+        {{- end }}
+    </article>
+</div>
