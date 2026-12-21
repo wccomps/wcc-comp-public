@@ -29,7 +29,7 @@
     <!-- Timeline View -->
     <div class="row">
         <div class="col-lg-10 mx-auto">
-            {{ range $.Site.Data.schedule.events }}
+            {{ range hugo.Data.schedule.events }}
             {{ $startDate := time.Format "2006-01-02" .start_time }}
             {{ $endDate := time.Format "2006-01-02" .end_time }}
             {{ $displayDate := time.Format "Jan 2, 2006" .start_time }}

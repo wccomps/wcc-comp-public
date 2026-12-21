@@ -1,5 +1,5 @@
 {{ $competitionId := path.Base .File.Dir }}
-{{ $competition := index (where $.Site.Data.competitions.competitions "id" $competitionId) 0 }}
+{{ $competition := index (where hugo.Data.competitions.competitions "id" $competitionId) 0 }}
 
 {{ with $competition.url }}<meta http-equiv="refresh" content="0; url={{ . }}">{{ end }}
 <div class="container my-5">

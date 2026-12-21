@@ -10,7 +10,7 @@
             <div class="col-md-4 mb-4">
                 <h6 class="fw-bold">Quick Links</h6>
                 <ul class="list-unstyled">
-                    {{ range .Site.Data.footer_links.quick_links }}
+                    {{ range hugo.Data.footer_links.quick_links }}
                     <li><a href="{{ .url }}" class="text-light text-decoration-none">{{ .name }}</a></li>
                     {{ end }}
                 </ul>
@@ -18,7 +18,7 @@
             <div class="col-md-4 mb-4">
                 <h6 class="fw-bold">Connect</h6>
                 <p class="text-light opacity-75">
-                    {{ range .Site.Data.footer_links.socials }}
+                    {{ range hugo.Data.footer_links.socials }}
                     <a href="{{ .url }}" class="text-light text-decoration-none" target="_blank">
                         <i class="bi {{ .icon }}"></i> {{ .name }}
                     </a><br>

@@ -1,5 +1,5 @@
 baseURL = "https://wccomps.org/"
-languageCode = "en-us"
+locale = "en-us"
 title = "WCCOMPS - Western Coalition of Competitions"
 
 ignoreLogs = ['warning-goldmark-raw-html']
