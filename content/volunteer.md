@@ -11,6 +11,6 @@ Sign-ups are open for the 2026-2027 WRCCDC operations team, which builds the sce
 
 ## Other teams
 
-Events also need red team, white team, black team, and orange team volunteers. [About](/about/) explains what each team does. To ask about joining one, write to [organizers@wrccdc.org](mailto:organizers@wrccdc.org).
+Events also need red team, white team, black team, and orange team volunteers. [About](/about/) explains what each team does. To ask about joining one, write to [info@wccomps.org](mailto:info@wccomps.org).
 
 Event dates are on the [schedule](/schedule/).
