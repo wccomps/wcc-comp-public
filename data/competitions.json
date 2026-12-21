@@ -4,7 +4,7 @@
       "id": "wrccdc",
       "name": "WRCCDC",
       "full_name": "Western Regional Collegiate Cyber Defense Competition",
-      "description": "The premier cyber defense competition for the Western United States. Teams defend corporate networks against live red team attacks while maintaining business operations.",
+      "description": "The CCDC regional for colleges and universities in Arizona, California, and Nevada. Student teams run and defend a business network while a red team attacks it.",
       "icon": "shield-check",
       "years": [
         {
@@ -173,19 +173,7 @@
         {
           "year": 2024,
           "theme": "Wobbly's World / Pasta & Playtime",
-          "qualifier_date": "February 10, 2024",
-          "regional_date": "March 22-24, 2024",
-          "winner": "Stanford University",
-          "runner_up": "UC Irvine",
-          "third_place": "Arizona State University",
           "scenario": "A parody of Five Nights at Freddy's."
-        },
-        {
-          "year": 2023,
-          "theme": "Healthcare IT Security",
-          "winner": "UC Irvine",
-          "runner_up": "Stanford University",
-          "third_place": "Cal Poly Pomona"
         }
       ]
     },
@@ -193,7 +181,7 @@
       "id": "prccdc",
       "name": "PRCCDC",
       "full_name": "Pacific Rim Collegiate Cyber Defense Competition",
-      "description": "Serving schools in Alaska, Hawaii, Guam, and the Pacific territories. A unique regional competition addressing the specific security challenges of island and remote networks.",
+      "description": "The CCDC regional for two- and four-year colleges in Washington, Oregon, and Idaho, and a qualifier for the National Collegiate Cyber Defense Competition.",
       "icon": "globe",
       "years": [
         {
@@ -260,65 +248,8 @@
       "id": "circus",
       "name": "CIRCUS",
       "full_name": "Collegiate Incident Response Competition for Undergraduate Students",
-      "description": "A digital forensics and incident response competition focused on investigating security incidents, analyzing artifacts, and providing comprehensive incident reports.",
+      "description": "An incident response and forensics competition. Teams investigate a client breach from the evidence, work out what happened, and present their findings.",
       "icon": "search",
-      "years": [
-        {
-          "year": 2026,
-          "theme": "Advanced Persistent Threats",
-          "timezone": "PST",
-          "events": [
-            {
-              "name": "Invitational #1",
-              "date": "Saturday, Oct. 11, 2025",
-              "time": "9:00 a.m. - 5:00 p.m."
-            },
-            {
-              "name": "Invitational #2",
-              "date": "Sunday, Nov. 2, 2025",
-              "time": "9:00 a.m. - 5:00 p.m."
-            },
-            {
-              "name": "Invitational #3",
-              "date": "Saturday, Nov. 15, 2025",
-              "time": "9:00 a.m. - 5:00 p.m."
-            },
-            {
-              "name": "Invitational #4",
-              "date": "Saturday, Dec. 6, 2025",
-              "time": "9:00 a.m. - 5:00 p.m."
-            },
-            {
-              "name": "Invitational #5",
-              "date": "Saturday, Dec. 20, 2025",
-              "time": "9:00 a.m. - 5:00 p.m."
-            },
-            {
-              "name": "Invitational #6",
-              "date": "Saturday, Jan. 24, 2026",
-              "time": "9:00 a.m. - 5:00 p.m."
-            },
-            {
-              "name": "Qualifiers",
-              "date": "Saturday, Feb. 7, 2026",
-              "time": "TBA"
-            },
-            {
-              "name": "Regionals",
-              "date": "Friday, Mar. 20, 2026 - Saturday, Mar. 21, 2026",
-              "time": "TBA"
-            },
-            {
-              "name": "Finals",
-              "date": "March 5-8, 2026",
-              "time": "9:00 a.m. - 3:00 p.m."
-            }
-          ],
-          "winner": "TBD",
-          "runner_up": "TBD",
-          "third_place": "TBD"
-        }
-      ],
       "url": "https://circuscomp.net/"
     }
   ]
