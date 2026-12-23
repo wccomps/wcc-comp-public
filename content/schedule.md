@@ -1,5 +1,5 @@
 ---
 title: "Schedule"
 layout: "schedule"
-description: "View the complete WCCOMPS event schedule including competitions, workshops, and training sessions"
+description: "Events for the current season. Times are Pacific."
 ---

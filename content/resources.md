@@ -1,173 +1,39 @@
 ---
 title: "Resources"
-description: "Access WCCOMPS open-source projects, archived materials, and cybersecurity training resources"
+description: "Files from past competitions and the open-source tools the events run on."
 ---
 
-## Resources
+## Archive
 
-WCCOMPS believes in giving back to the community through open-source projects, archived competition materials, and educational resources. Everything here is free to use and contribute to.
+[archive.wccomps.org](https://archive.wccomps.org) holds files from past events, free to download.
 
-## Open Source Projects
+- **[Virtual machine images](https://archive.wccomps.org/images/)**: the networks teams defended at WRCCDC invitationals, qualifiers, and regionals, by season from 2015 on.
+- **[Packet captures](https://archive.wccomps.org/pcaps/)**: full traffic from the competition network. The oldest is from 2012; not every season is there.
+- **[CIRCUS cases](https://archive.wccomps.org/other/dfir/circus/)**: system images and collected evidence from CIRCUS incident response scenarios, from 2024 on.
+- **[WRCCDC forensic artifacts](https://archive.wccomps.org/other/dfir/wrccdc-dfir-analysis/)**: Windows and Linux artifacts collected from competition systems and presented at Blue Team Con 2023. Free to use for research with credit to the authors.
+- **[Competing for the Future](https://archive.wccomps.org/other/Competing-For-The-Future.pdf)**: slides from 2019 on organizing and automating security competitions.
 
-We maintain several open-source projects on GitHub that support competition operations and cybersecurity education. Visit our [GitHub organization](https://github.com/wrccdc-org) to explore all projects.
+The archive's [README](https://archive.wccomps.org/README.md) explains how to open the captures, how to import and network the images, and how the black team builds the systems. Windows images need your own license keys. We can't offer support for using the files.
 
-### Competitor Container
-A containerized environment allowing teams to request tools and resources for their optional "jump box" access during competitions. Provides isolated, controlled access to security tools.
+Browsers flag some of the files, so they return 404 on the website. Those are available over SFTP with the [current login](https://archive.wccomps.org/wccomps-sftp-access.txt), which changes weekly.
 
-**Technology:** Docker  
-**Repository:** [github.com/wrccdc-org/competitor-container](https://github.com/wrccdc-org/competitor-container)
+## Open source
 
-### Aweful DNS
-A DNS proxy specifically designed for WRCCDC competitions. Handles complex DNS requirements for competition infrastructure while maintaining realistic constraints.
+Code we use to run the competitions is public at [github.com/wccomps](https://github.com/wccomps).
 
-**Technology:** Go  
-**Repository:** [github.com/wrccdc-org/aweful-dns](https://github.com/wrccdc-org/aweful-dns)
+### Running an event
 
-### Container Images
-Shared repository for container images built for WRCCDC. Includes various service containers, scoring engines, and infrastructure components used in our competitions.
+- **[battleship](https://github.com/wccomps/battleship)**: a web app for deploying, resetting, snapshotting, and tearing down competition VM pods on Proxmox.
+- **[wccomps-portal](https://github.com/wccomps/wccomps-portal)**: competition management for WRCCDC, with team ticketing through a Discord bot and a web app for inject grading and scoring.
+- **[reg-portal](https://github.com/wccomps/reg-portal)**: the team registration portal, set up for the CCDC regionals in the 2026-2027 season.
+- **[aweful-proxy](https://github.com/wccomps/aweful-proxy)**: a SOCKS5 proxy for reaching many identical team networks by name, with a listener for each team that uses that team's DNS server and NAT range.
+- **[aweful-dns](https://github.com/wccomps/aweful-dns)**: a DNS proxy that answers for each team and translates internal addresses to that team's external range.
+- **[competitor-container](https://github.com/wccomps/competitor-container)**: the optional "jump box", a container teams reach over SSH to test their services from outside their own network.
+- **[container-images](https://github.com/wccomps/container-images)**: shared container images built for WRCCDC.
+- **[wrccdc-info-display](https://github.com/wccomps/wrccdc-info-display)**: the lobby display at regionals, a live grid of service status drawn from the [Quotient](https://github.com/dbaseqp/Quotient) scoring engine.
 
-**Technology:** Python, Docker  
-**Repository:** [github.com/wrccdc-org/container-images](https://github.com/wrccdc-org/container-images)
+### Websites
 
-### Arena Website
-The WRCCDC Arena website provides a simple but useful page with links for students during competitions. Includes quick access to documentation, scoring, and support.
-
-**Technology:** HTML/CSS  
-**Repository:** [github.com/wrccdc-org/arena.wrccdc.org](https://github.com/wrccdc-org/arena.wrccdc.org)
-
-### Website Source
-The source code for the WRCCDC website built with Hugo. A great reference for other competitions looking to build similar sites.
-
-**Technology:** Hugo  
-**Repository:** [github.com/wrccdc-org/Website-Hugo-Source-Code](https://github.com/wrccdc-org/Website-Hugo-Source-Code)
-
-**Want to contribute?** We welcome contributions to all our projects. See individual repositories for contribution guidelines.
-
-## Competition Archive
-
-Access past competition materials, scenarios, and documentation at our archive:
-
-**[archive.wccomps.org](https://archive.wccomps.org)**
-
-### What's in the Archive?
-
-- **Competition scenarios** - Past business scenarios and network architectures
-- **Injects and tasks** - Historical business injects used in competitions
-- **Winner write-ups** - Strategies and approaches from successful teams
-- **Photo galleries** - Event photos from competitions over the years
-- **Statistical data** - Competition metrics and historical trends
-- **Documentation** - Technical documentation from past events
-
-## Training Materials
-
-### Preparation Guides
-
-**CCDC Preparation Guide**  
-Comprehensive guide for teams preparing for CCDC competitions covering technical skills, team organization, and strategy.
-
-**DFIR Competition Prep**  
-Guide for digital forensics and incident response competitions with tool recommendations and investigation methodologies.
-
-### Practice Scenarios
-
-We provide practice scenarios that teams can use for training:
-
-- **Basic Blue Team Defense** - Introductory scenario for beginners
-- **Advanced Red Team Engagement** - Complex multi-stage attack scenario
-- **DFIR Investigation** - Practice forensics case with artifacts
-- **Business Operations** - Handling injects while maintaining security
-
-*Contact us to access practice scenario VMs and documentation*
-
-## Community Contributions
-
-WCCOMPS actively contributes to the broader cybersecurity community through:
-
-### Academic Partnerships
-
-- Collaboration with university cybersecurity programs
-- Curriculum development consultation
-- Guest lectures and workshops
-- Research support and data sharing
-
-### Industry Collaboration
-
-- Tool development with security vendors
-- Competition format innovation
-- Best practices documentation
-- Standards development
-
-### Other Competition Support
-
-We assist other competition organizers with:
-
-- Infrastructure and tooling advice
-- Scenario development consultation
-- Volunteer training resources
-- Operational procedures and documentation
-
-Contact us at **events@wccomps.org** if you need help organizing a competition.
-
-## Recommended External Resources
-
-### Learning Platforms
-
-- **TryHackMe** - Interactive cybersecurity training
-- **HackTheBox** - Penetration testing practice
-- **OverTheWire** - War games for learning
-- **PicoCTF** - Beginner-friendly CTF platform
-
-### Tools & References
-
-- **NIST Cybersecurity Framework** - Industry standard framework
-- **MITRE ATT&CK** - Adversary tactics and techniques
-- **CIS Controls** - Security best practices
-- **OWASP Top 10** - Web application security
-
-### Community Forums
-
-- **r/netsec** - Network security community on Reddit
-- **r/AskNetsec** - Questions and advice
-- **Security StackExchange** - Q&A platform
-
-## Documentation
-
-### For Competitors
-
-- Competition rules and policies
-- Registration guides
-- Technical requirements
-- Code of conduct
-
-### For Volunteers
-
-- Volunteer handbook
-- Role-specific training materials
-- Red team guidelines
-- Scoring engine documentation
-
-### For Organizers
-
-- Competition planning checklist
-- Infrastructure setup guides
-- Budget templates
-- Timeline and milestone planning
-
-## Stay Updated
-
-Join our community to stay connected with WCCOMPS for the latest resources, updates, and discussions:
-
-- **GitHub:** [github.com/wrccdc-org](https://github.com/wrccdc-org)
-- **Email:** info@wccomps.org
-
-## Contributing
-
-Have resources to share or improvements to suggest? We'd love to hear from you:
-
-- Submit pull requests on any of our GitHub repositories
-- Share your write-ups from competitions
-- Contribute practice scenarios for training
-- Report issues or suggest features
-- Join discussions on our community channels
-
-Together we can build better resources for the entire cybersecurity education community!
+- **[wcc-comp-public](https://github.com/wccomps/wcc-comp-public)**: this website.
+- **[circus-web](https://github.com/wccomps/circus-web)**: the CIRCUS website.
+- **[arena.wrccdc.org](https://github.com/wccomps/arena.wrccdc.org)**: the WRCCDC Arena page, a set of links for students.

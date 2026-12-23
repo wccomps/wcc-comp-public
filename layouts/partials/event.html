@@ -1,0 +1,19 @@
+{{- $start := time.AsTime .start_time }}
+{{- $end := time.AsTime .end_time }}
+{{- $multiDay := ne ($start.Format "2006-01-02") ($end.Format "2006-01-02") }}
+{{- $sameMonth := eq ($start.Format "2006-01") ($end.Format "2006-01") }}
+<li class="event" data-end="{{ $end.Format "2006-01-02" }}">
+    <div class="event-date">
+        <span class="event-month">{{ $start.Format "Jan" }}</span>
+        <span class="event-day">{{ $start.Format "2" }}{{ if and $multiDay $sameMonth }}&ndash;{{ $end.Format "2" }}{{ end }}</span>
+        <span class="event-year">{{ $start.Format "2006" }}</span>
+    </div>
+    <div class="event-body">
+        <h3 class="event-title"><a href="{{ .url }}">{{ .title }}</a></h3>
+        <p class="event-meta">
+            {{- if $multiDay }}{{ $start.Format "Monday, Jan 2" }} to {{ $end.Format "Monday, Jan 2" }}
+            {{- else }}{{ $start.Format "Monday" }}, {{ $start.Format "3:04 PM" }} to {{ $end.Format "3:04 PM" }}{{ end -}}
+        </p>
+        <p>{{ .description }}</p>
+    </div>
+</li>

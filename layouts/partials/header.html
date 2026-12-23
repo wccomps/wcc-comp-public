@@ -1,19 +1,18 @@
-<header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="/">
-                <i class="bi bi-shield-lock"></i> WCCOMPS
-            </a>
+            <a class="navbar-brand" href="/">WCCOMPS</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    {{ range .Site.Data.header_links.main }}
+                    {{- $current := .RelPermalink }}
+                    {{- range hugo.Data.header_links.main }}
                     <li class="nav-item">
-                        <a class="nav-link" href="{{ .url }}">{{ .name }}</a>
+                        <a class="nav-link{{ if hasPrefix $current .url }} active{{ end }}" href="{{ .url }}"{{ if eq $current .url }} aria-current="page"{{ end }}>{{ .name }}</a>
                     </li>
-                    {{ end }}
+                    {{- end }}
                 </ul>
             </div>
         </div>

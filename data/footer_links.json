@@ -1,7 +1,7 @@
 {
   "quick_links": [
     {
-      "name": "About Us",
+      "name": "About",
       "url": "/about/"
     },
     {
@@ -9,28 +9,33 @@
       "url": "/competitions/"
     },
     {
-      "name": "Sponsor Us",
-      "url": "/sponsor/"
+      "name": "Schedule",
+      "url": "/schedule/"
     },
     {
       "name": "Volunteer",
       "url": "/volunteer/"
+    },
+    {
+      "name": "Sponsor",
+      "url": "/sponsor/"
+    },
+    {
+      "name": "Resources",
+      "url": "/resources/"
     }
   ],
   "socials": [
     {
-      "name": "Email",
-      "icon": "bi-envelope",
+      "name": "info@wccomps.org",
       "url": "mailto:info@wccomps.org"
     },
     {
       "name": "GitHub",
-      "icon": "bi-github",
-      "url": "https://github.com/wrccdc-org"
+      "url": "https://github.com/wccomps"
     },
     {
       "name": "Archive",
-      "icon": "bi-archive",
       "url": "https://archive.wccomps.org"
     }
   ]

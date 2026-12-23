@@ -1,34 +1,27 @@
-<footer class="bg-dark text-light py-5 mt-5">
+<footer class="site-footer">
     <div class="container">
-        <div class="row">
-            <div class="col-md-4 mb-4">
-                <h5 class="fw-bold">
-                    <i class="bi bi-shield-lock"></i> WCCOMPS
-                </h5>
-                <p class="text-light opacity-75">Western Coalition of Competitions - Empowering the next generation of cybersecurity professionals through world-class competitions and education.</p>
+        <div class="row gy-4">
+            <div class="col-md-6">
+                <p class="footer-brand">WCCOMPS</p>
+                <p class="footer-note">Western Coalition of Competitions: the WRCCDC, PRCCDC and CIRCUS collegiate cybersecurity competitions.</p>
             </div>
-            <div class="col-md-4 mb-4">
-                <h6 class="fw-bold">Quick Links</h6>
-                <ul class="list-unstyled">
-                    {{ range .Site.Data.footer_links.quick_links }}
-                    <li><a href="{{ .url }}" class="text-light text-decoration-none">{{ .name }}</a></li>
-                    {{ end }}
+            <div class="col-6 col-md-3">
+                <h2 class="footer-heading">Site</h2>
+                <ul class="list-unstyled mb-0">
+                    {{- range hugo.Data.footer_links.quick_links }}
+                    <li><a href="{{ .url }}">{{ .name }}</a></li>
+                    {{- end }}
                 </ul>
             </div>
-            <div class="col-md-4 mb-4">
-                <h6 class="fw-bold">Connect</h6>
-                <p class="text-light opacity-75">
-                    {{ range .Site.Data.footer_links.socials }}
-                    <a href="{{ .url }}" class="text-light text-decoration-none" target="_blank">
-                        <i class="bi {{ .icon }}"></i> {{ .name }}
-                    </a><br>
-                    {{ end }}
-                </p>
+            <div class="col-6 col-md-3">
+                <h2 class="footer-heading">Contact</h2>
+                <ul class="list-unstyled mb-0">
+                    {{- range hugo.Data.footer_links.socials }}
+                    <li><a href="{{ .url }}">{{ .name }}</a></li>
+                    {{- end }}
+                </ul>
             </div>
         </div>
-        <hr class="bg-light">
-        <div class="text-center text-light opacity-75">
-            <p>&copy; {{ now.Year }} WCCOMPS. All rights reserved.</p>
-        </div>
+        <p class="footer-legal">&copy; {{ now.Year }} WCCOMPS</p>
     </div>
 </footer>
